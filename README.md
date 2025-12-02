@@ -43,6 +43,6 @@ The interface is fully responsive and optimized for desktop and mobile devices.
 
 ## 🚀 Deployment
 
-You can deploy this project easily using **Netlify**:
+You can deploy this project easily using **Netlify**
 
 
