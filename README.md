@@ -37,14 +37,12 @@ The interface is fully responsive and optimized for desktop and mobile devices.
 | **Styling** | Custom CSS with Google Fonts (`Poppins`) |
 | **Icons** | [Feather Icons](https://feathericons.com/) (via SVG) |
 | **Fonts** | [Google Fonts - Poppins](https://fonts.google.com/specimen/Poppins) |
-| **Hosting/Deployment** | GitHub Pages or any static hosting platform |
+| **Hosting/Deployment** | Netlify |
 
 ---
 
 ## 🚀 Deployment
 
-You can deploy this project easily using **GitHub Pages**:
+You can deploy this project easily using **Netlify**:
 
-### 🧩 Steps
 
-1. Create a new GitHub repository and upload your project files:
